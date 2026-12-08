@@ -20,6 +20,8 @@ end)()
 
 dopath("my_functions")
 
+dopath("no_xim_hack")
+
 dopath("cfg_debian")
 
 ioncore.set{
